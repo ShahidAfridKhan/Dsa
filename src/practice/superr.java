@@ -11,3 +11,26 @@ class cCild extends superr{
         super.display();
     }
 }
+/*
+select avg(salary) from emp where avg(salaty) < (select
+
+
+select max(salary) from emp where salary >(select max(salary) from emp);
+
+select * from emp where sal>(select avg(sal) frm emp);
+
+select max(sal) from emp order by desc limit 3;
+
+select emp_n from emp where emp_dept ="IT";
+
+select dept_id, max(sal) from emp group by dept_id;'
+
+
+select name from emp where sal > 50k
+
+select name fro emp where name Like '_A%';
+
+select dept_id,max(sal) from emp group by deptid ;
+
+select dept_id,max(sal) from emp group by dept_id order by desc limit 3;
+ */
