@@ -1,8 +1,6 @@
 package NewSet.dsa.collections.arraylist.practice;
-import java.util.*;
 
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 class Shahid{
