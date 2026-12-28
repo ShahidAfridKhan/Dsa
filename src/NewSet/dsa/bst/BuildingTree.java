@@ -1,5 +1,7 @@
 package NewSet.dsa.bst;
 
+import java.util.LinkedList;
+import java.util.*;
 public class BuildingTree {
     static class Node{
         int data;
@@ -50,6 +52,27 @@ public class BuildingTree {
         postorder(root.right);
         System.out.print(root.data+" ");
     }
+    public static void levelOrder(Node root){
+        Queue<Node>q=new LinkedList<>();
+
+        q.add(root);
+
+        while(q.size()>0){
+            Node current=q.peek();
+
+            q.remove();
+
+            System.out.println(current.data+" ");
+
+            if(current.left!=null){
+                q.add(current.left);
+            }
+            if(current.right!=null){
+                q.add(current.right);
+            }
+        }
+        System.out.println();
+    }
 
 
     public static void main(String[] args) {
@@ -58,9 +81,8 @@ public class BuildingTree {
 
         Node result=Tree(nums);
 
-        postorder(result);
+
+        levelOrder(result);
         System.out.println();
-
-
     }
 }
