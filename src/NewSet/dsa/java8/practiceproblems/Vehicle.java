@@ -1,6 +1,5 @@
 package NewSet.dsa.java8.practiceproblems;
 
-import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 

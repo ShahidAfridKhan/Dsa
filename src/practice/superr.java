@@ -3,6 +3,10 @@ package practice;
 public class superr {
     void display(){
         System.out.println("OOOO");
+<<<<<<< afrid
+        System.out.println("((((9");
+=======
+>>>>>>> main
     }
 }
 class cCild extends superr{
@@ -11,6 +15,8 @@ class cCild extends superr{
         super.display();
     }
 }
+<<<<<<< afrid
+=======
 /*
 select avg(salary) from emp where avg(salaty) < (select
 
@@ -34,3 +40,4 @@ select dept_id,max(sal) from emp group by deptid ;
 
 select dept_id,max(sal) from emp group by dept_id order by desc limit 3;
  */
+>>>>>>> main
